@@ -12,6 +12,17 @@ COME SCRIVERE UN AGGIORNAMENTO
 Questo riquadro di istruzioni non compare nell'app.
 -->
 
+# Questionario: le vostre proposte per l'azienda e il contratto interno
+data: 26/11/2026
+tipo: Comunicazione
+in evidenza: sì
+
+Vogliamo raccogliere le vostre idee su cosa migliorare in azienda: proposte, suggerimenti, problemi da risolvere. Le useremo per preparare le richieste da presentare all'azienda e, dove possibile, da inserire nel contratto interno.
+
+Il questionario è **anonimo** e bastano pochi minuti: https://it.surveymonkey.com/r/V2HZ8XF
+
+Più risposte arrivano, più forti saremo al tavolo con l'azienda. Grazie a tutti per il contributo!
+
 # Incontro con l'azienda: ferie, PAR e chiusure
 data: 05/11/2026
 tipo: Incontro con l'azienda
