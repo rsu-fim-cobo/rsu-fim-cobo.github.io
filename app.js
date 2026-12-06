@@ -189,7 +189,7 @@
         ${x.testo ? `<div class="rich">${rich(x.testo)}</div>` : ""}
         ${long ? `<button class="more" type="button" aria-expanded="false" data-i="${i}">Leggi tutto</button>` : ""}
         ${(x.allegati || []).length ? `<div class="files">${x.allegati.map(f =>
-          `<a class="file" href="${esc(safeHref(f.href))}" target="_blank" rel="noopener">${ICON_PDF}<span>${esc(f.label)}</span></a>`).join("")}</div>` : ""}
+          fileLink(f)).join("")}</div>` : ""}
       </article>`;
     }).join("");
     };
@@ -340,6 +340,12 @@
   });
 
   /* ---------- CONVENZIONI ---------- */
+  const ICON_IMG = `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9.5" r="1.6" fill="currentColor"/><path d="M4 17l5-5 4 4 2.5-2.5L20 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+  const isImg = h => /\.(jpe?g|png|webp|gif)$/i.test(String(h || ""));
+  function fileLink(f) {
+    const img = isImg(f.href);
+    return `<a class="file${img ? " img" : ""}" href="${esc(safeHref(f.href))}" target="_blank" rel="noopener">${img ? ICON_IMG : ICON_PDF}<span>${esc(f.label)}</span></a>`;
+  }
   const ICON_PDF = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 13h6M9 16.5h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
   const ICON_EXT = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const safeHref = h => /^(https?:\/\/|[\w./ -]+$)/i.test(h) && !/^\s*javascript:/i.test(h) ? h : "#";
@@ -356,7 +362,7 @@
         ${x.contatti ? `<div><dt>Contatti</dt><dd>${inline(x.contatti)}</dd></div>` : ""}
       </dl>` : ""}
       ${x.allegati.length ? `<div class="files">${x.allegati.map(f =>
-        `<a class="file" href="${esc(safeHref(f.href))}" target="_blank" rel="noopener">${ICON_PDF}<span>${esc(f.label)}</span></a>`).join("")}</div>` : ""}
+        fileLink(f)).join("")}</div>` : ""}
       ${exp}
     </article>`;
   }

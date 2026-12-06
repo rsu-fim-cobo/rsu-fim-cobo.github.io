@@ -181,6 +181,7 @@ main{max-width:720px;margin:0 auto;padding-block:18px calc(var(--tab-h) + 28px +
 .file svg{width:22px;height:22px;flex:none;color:var(--hot)}
 .file span{min-width:0;overflow-wrap:anywhere}
 .file::after{content:"PDF";margin-left:auto;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.file.img::after{content:"IMMAGINE"}
 .file:hover{border-color:var(--muted)}
 
 /* "Da riferire" (grigio chiaro): la scritta dello stato è un po' più scura, per leggerla bene */

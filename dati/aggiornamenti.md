@@ -15,6 +15,8 @@ Questo riquadro di istruzioni non compare nell'app.
 # Assemblea sul Fondo Cometa
 data: 06/12/2026
 tipo: Assemblea
+in evidenza: sì
+allegato: Avviso dell'assemblea | allegati/assemblea-fondo-cometa-10-12-2026.jpg
 
 È convocata un'assemblea per tutte le lavoratrici e tutti i lavoratori di COBO dedicata al **Fondo Cometa**: vantaggi e opportunità per lavoratrici e lavoratori metalmeccanici.
 
