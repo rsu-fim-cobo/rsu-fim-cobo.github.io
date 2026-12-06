@@ -12,6 +12,22 @@ COME SCRIVERE UN AGGIORNAMENTO
 Questo riquadro di istruzioni non compare nell'app.
 -->
 
+# Assemblea sul Fondo Cometa
+data: 06/12/2026
+tipo: Assemblea
+
+È convocata un'assemblea per tutte le lavoratrici e tutti i lavoratori di COBO dedicata al **Fondo Cometa**: vantaggi e opportunità per lavoratrici e lavoratori metalmeccanici.
+
+- **Data**: giovedì 10 dicembre 2026
+- **Luogo**: Area Ricevimento Merci
+- **Turno normale e primo turno**: 9:00 - 10:30
+- **Secondo turno**: 21:00 - 22:00
+- **Terzo turno**: 22:00 - 23:00
+
+Nel turno dalle 9:00 alle 10:30 sarà presente il direttore del Fondo Cometa, **Federico Spiniello**.
+
+Partecipate tutti!
+
 # Questionario: le vostre proposte per l'azienda e il contratto interno
 data: 26/11/2026
 tipo: Comunicazione
