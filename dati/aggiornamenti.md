@@ -15,7 +15,6 @@ Questo riquadro di istruzioni non compare nell'app.
 # ❌ ANNULLATA – Assemblea sul Fondo Cometa
 data: 10/12/2026
 tipo: Assemblea
-in evidenza: sì
 
 ❌ **ANNULLATA** ❌
 
